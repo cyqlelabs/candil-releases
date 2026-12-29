@@ -111,9 +111,9 @@ adb install -r candil.apk
 
 ## Updates
 
-Candil doesn't update itself. To get a new version, repeat the installation with the same address. Your favorites and history stay.
+When there's a new version, **Update Candil** appears at the top of the menu. Select it and follow the steps. Your favorites and history stay. The first time, your TV asks you to let Candil install apps.
 
-To hear about new versions, select **Watch → Custom → Releases** at the top of this page.
+Version 1.2 can't update itself. If you have it, install the new one by hand once, with the same address.
 
 ## En español
 
@@ -135,7 +135,9 @@ To hear about new versions, select **Watch → Custom → Releases** at the top 
 
 La app del celular Google TV tiene un control remoto con teclado, que ayuda mucho en el paso 2.
 
-Funciona en televisores, proyectores y TV boxes con Android 8 o posterior. No funciona en Samsung, LG, Roku ni Apple TV. Para actualizar, repetí la instalación: tus favoritos y tu historial quedan.
+Funciona en televisores, proyectores y TV boxes con Android 8 o posterior. No funciona en Samsung, LG, Roku ni Apple TV.
+
+Cuando hay una versión nueva, aparece **Actualizar Candil** arriba en el menú. Elegilo y seguí los pasos: tus favoritos y tu historial quedan. La primera vez, el televisor te pide que le permitas a Candil instalar apps. La versión 1.2 no se actualiza sola: si la tenés, instalá la nueva a mano una vez, con la misma dirección.
 
 Candil no emite ni aloja canales. Muestra señales publicadas en internet por terceros; la disponibilidad depende de cada emisora y algunas solo se ven en su país.
 
