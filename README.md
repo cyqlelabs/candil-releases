@@ -55,10 +55,10 @@ Scan the code on the TV with your phone and paste a link there: an M3U playlist,
 You need about five minutes and the TV's remote.
 
 1. On the TV, open the Play Store and install **Downloader by AFTVnews**. It's free.
-2. Open Downloader, type this address and select **Go**:
+2. Open Downloader, type this address, including `https://`, and select **Go**:
 
    ```
-   github.com/cyqlelabs/candil-releases/releases/latest/download/candil.apk
+   https://github.com/cyqlelabs/candil-releases/releases/latest/download/candil.apk
    ```
 
 3. When the download ends, select **Install**. The first time, the TV asks for permission: open **Settings**, allow Downloader, go back and select **Install** again.
@@ -124,10 +124,10 @@ To hear about new versions, select **Watch → Custom → Releases** at the top 
 **Prendés la tele y ya hay algo para ver.** Candil reúne más de 10.000 canales en vivo y gratuitos de todo el mundo. Aprende qué mirás y a qué hora, te avisa cuando empieza un programa y oculta los canales caídos. No pide cuenta ni tiene publicidad propia.
 
 1. En el televisor, abrí Play Store e instalá **Downloader by AFTVnews**. Es gratis.
-2. Abrí Downloader, escribí esta dirección y elegí **Go**:
+2. Abrí Downloader, escribí esta dirección, con el `https://`, y elegí **Go**:
 
    ```
-   github.com/cyqlelabs/candil-releases/releases/latest/download/candil.apk
+   https://github.com/cyqlelabs/candil-releases/releases/latest/download/candil.apk
    ```
 
 3. Cuando termine la descarga, elegí **Instalar**. La primera vez, el televisor pide permiso: entrá en **Configuración**, habilitá Downloader, volvé y elegí **Instalar** de nuevo.
